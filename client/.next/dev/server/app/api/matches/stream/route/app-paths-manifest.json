@@ -1,0 +1,3 @@
+{
+  "/api/matches/stream/route": "app/api/matches/stream/route.js"
+}
